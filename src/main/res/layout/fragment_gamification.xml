@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/your_achievements"
+            android:textSize="35sp"
+            android:textStyle="bold" />
+
+        <!-- Placeholder for badges - Using weight to fit screen -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:importantForAccessibility="no"
+                android:src="@android:drawable/btn_star_big_on"
+                android:padding="8dp" />
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:importantForAccessibility="no"
+                android:src="@android:drawable/btn_star_big_off"
+                android:padding="8dp" />
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:importantForAccessibility="no"
+                android:src="@android:drawable/btn_star_big_off"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/stats"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/streak_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/saving_streak_5_days" />
+
+        <TextView
+            android:id="@+id/streak_text2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Achievements"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/streak_text3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Save R1000 (In progress)" />
+
+        <TextView
+            android:id="@+id/streak_text11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Save R5000 (incompleted)" />
+
+        <TextView
+            android:id="@+id/streak_text4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Save for 5 days (In progress)" />
+
+        <TextView
+            android:id="@+id/streak_text6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Save for 10 days (incomplete)" />
+
+        <TextView
+            android:id="@+id/streak_text7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Save for 30 days (incomplete)" />
+
+        <TextView
+            android:id="@+id/streak_text5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Create your first financial Goal (Completed)" />
+
+        <TextView
+            android:id="@+id/streak_text10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Create 10 financial Goals (incomplete)" />
+
+        <TextView
+            android:id="@+id/streak_text8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Finish a financial Goal (in progess)" />
+
+        <TextView
+            android:id="@+id/streak_text9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="- Finish 5 financial Goals (incomplete)" />
+
+    </LinearLayout>
+</ScrollView>

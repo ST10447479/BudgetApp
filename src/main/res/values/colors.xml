@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary (Trust / Finance) -->
+    <color name="primary">#1E3A8A</color>         <!-- Deep Blue -->
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Secondary (Money / Growth) -->
+    <color name="secondary">#10B981</color>       <!-- Emerald Green -->
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Background -->
+    <color name="background">#F9FAFB</color>      <!-- Light Gray -->
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <!-- Green -->
+    <!-- Orange -->
+    <!-- Red -->
+
+    <!-- Text Colors -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+
+    <!-- Divider / Border -->
+
+    <!-- Legacy Colors -->
+    <color name="purple_500">#FF6200EE</color>
+
+    <!-- 🔴 RED -->
+
+    <!-- 🌸 PINK -->
+
+    <!-- 🟠 ORANGE -->
+
+    <!-- 🟡 YELLOW -->
+
+    <!-- 🟢 GREEN -->
+
+    <!-- 🔵 BLUE -->
+
+    <!-- 🔷 CYAN -->
+
+    <!-- 🟣 PURPLE -->
+
+    <!-- 🟤 BROWN -->
+
+    <!-- ⚫ GREY -->
+
+</resources>
